@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "avito-i2i"
+version = "0.1.0"
+description = "Item-to-item recommendation experiments in Google Colab"
+requires-python = ">=3.10"
+dependencies = [
+  "polars>=1.20,<2",
+  "numpy>=1.26,<3",
+  "scipy>=1.12,<2",
+  "matplotlib>=3.8,<4",
+]
+
+[project.optional-dependencies]
+ranking = ["catboost>=1.2,<2"]
+dev = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
