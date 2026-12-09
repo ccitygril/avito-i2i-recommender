@@ -14,6 +14,7 @@ artifacts/
 outputs/
 *.parquet
 *.csv
+!/answer_extra.csv
 *.pkl
 *.joblib
 *.cbm
