@@ -21,3 +21,8 @@ outputs/
 *.npz
 *.npy
 catboost_info/
+
+.idea/
+.ruff_cache/
+public_dataset/
+!models/cat.cbm
